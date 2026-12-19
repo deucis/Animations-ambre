@@ -14,6 +14,11 @@
       "id": "assise-parle-v2-2026-12-19",
       "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/assise-parle-v2-2026-12-19.zip.b64",
       "sha256": "628e6a0c391fadc9116750675f4db8ee953b97cab6deb8b09de8f279ab60d2a6"
+    },
+    {
+      "id": "marche-corrigee-2026-12-19",
+      "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/marche-corrigee-2026-12-19.zip.b64",
+      "sha256": "7a1cee1934664d74085d51fd22d231bc9cb73d07396971cd530a335058b8a8d9"
     }
   ]
 }
