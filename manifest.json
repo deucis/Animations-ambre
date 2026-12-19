@@ -1,0 +1,19 @@
+{
+  "packs": [
+    {
+      "id": "marche-vive-2026-12-19",
+      "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/marche-vive-2026-12-19.zip.b64",
+      "sha256": "026006a205a9b472ada42c0d119af34f2f1ef78b3819dc0c060d4593290331fc"
+    },
+    {
+      "id": "marche-30fps-2026-12-19",
+      "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/marche-30fps-2026-12-19.zip.b64",
+      "sha256": "2b591cd8ede750fdf8cc95b33f892d3ae46510f328da776f32442c22262853e3"
+    },
+    {
+      "id": "assise-parle-v2-2026-12-19",
+      "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/assise-parle-v2-2026-12-19.zip.b64",
+      "sha256": "628e6a0c391fadc9116750675f4db8ee953b97cab6deb8b09de8f279ab60d2a6"
+    }
+  ]
+}
