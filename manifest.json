@@ -24,6 +24,11 @@
       "id": "danse-noel-2026-12-20",
       "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/danse-noel-2026-12-20.zip.b64",
       "sha256": "3ca8e8ab1d6c790e648eb42a3c7150f5aa36e8a7f223a8a4b86522f2e7f488a5"
+    },
+    {
+      "id": "jonglage-noel-2026-12-21",
+      "url": "https://raw.githubusercontent.com/deucis/animations-ambre/main/packs/jonglage-noel-2026-12-21.zip.b64",
+      "sha256": "ce35d42c679091075037c140e198d37b279e2541325405ebe9852547109fc4ba"
     }
   ]
 }
